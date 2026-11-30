@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шахло, кофе? ☕</title>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Infant:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="radio" name="s" id="r1" checked><input type="radio" name="s" id="r2"><input type="radio" name="s" id="r3"><input type="radio" name="s" id="r4"><input type="checkbox" id="yes">
+<div class="sky"></div><div class="aurora"></div>
+
+<!-- 1. Обложка -->
+<section class="page p1">
+  <div class="cup"><i class="steam"></i><i class="steam"></i><i class="steam"></i><div class="mug"></div><div class="plate"></div></div>
+  <div class="hello">Для тебя есть особое приглашение</div>
+  <h1 class="name">Шахло</h1>
+  <p class="tag">Тебя ждёт тёплый вечер и чашка хорошего кофе.</p>
+  <div class="hint">открой, чтобы узнать ›</div>
+</section>
+
+<!-- 2. Почему кофе -->
+<section class="page p2">
+  <i class="petal" style="--x:8%;--d:9s;--w:0s"></i><i class="petal" style="--x:25%;--d:12s;--w:-4s"></i><i class="petal" style="--x:45%;--d:10s;--w:-2s"></i><i class="petal" style="--x:65%;--d:13s;--w:-7s"></i><i class="petal" style="--x:82%;--d:11s;--w:-3s"></i><i class="petal" style="--x:94%;--d:14s;--w:-9s"></i>
+  <div class="scroll">
+    <h2>Почему кофе?</h2>
+    <p>Потому что лучшие разговоры начинаются с горячей чашки.</p>
+    <p>Потому что хочется послушать твои истории и мечты.</p>
+    <p>Потому что с тобой время летит незаметно.</p>
+    <p>И потому что иногда просто нужен повод, чтобы встретиться.</p>
+  </div>
+</section>
+
+<!-- 3. Детали -->
+<section class="page p3">
+  <h2>Детали встречи</h2>
+  <p>Коснись карточки, чтобы её перевернуть</p>
+  <div class="grid">
+    <div class="card" tabindex="0"><div class="face front">📅<b>Когда</b></div><div class="face back"> Завтра (01.12.2026)</div></div>
+    <div class="card" tabindex="0"><div class="face front">📍<b>Где</b></div><div class="face back">FAMILY-MED</div></div>
+    <div class="card" tabindex="0"><div class="face front">☕<b>Что пьём</b></div><div class="face back">Капучино, латте или чай. Всё, что захочешь.</div></div>
+    <div class="card" tabindex="0"><div class="face front">🍰<b>К кофе</b></div><div class="face back">Самый вкусный десерт угощаю я.</div></div>
+  </div>
+</section>
+
+<!-- 4. Вопрос -->
+<section class="page p4">
+  <i class="burst" style="--x:18%;--y:22%;--c:var(--gold);--w:0s"></i>
+  <i class="burst" style="--x:82%;--y:18%;--c:var(--pink);--w:-1.2s"></i>
+  <i class="burst" style="--x:50%;--y:10%;--c:var(--teal);--w:-2.4s"></i>
+  <i class="burst" style="--x:12%;--y:72%;--c:var(--pink);--w:-0.6s"></i>
+  <i class="burst" style="--x:88%;--y:70%;--c:var(--gold);--w:-1.8s"></i>
+  <div class="ask">
+    <div class="crown">☕</div>
+    <div class="big">Выпьем кофе вместе?</div>
+    <div class="btns">
+      <label for="yes" class="btn yes">Да, с радостью!</label>
+      <span class="btn no">Нет</span>
+    </div>
+  </div>
+  <div class="done"><b>Ура, договорились!</b>Спасибо, Шахло. Я уже жду нашей встречи, а кофе будет самым вкусным.<div class="heart">♥</div></div>
+</section>
+
+<nav aria-label="Листы открытки">
+  <label for="r1" title="Лист 1">☕</label><label for="r2" title="Лист 2">🌸</label><label for="r3" title="Лист 3">✨</label><label for="r4" title="Лист 4">💌</label>
+</nav>
+</body>
+</html>
